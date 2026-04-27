@@ -1,0 +1,21 @@
+team,matches_played,goals_scored,goals_conceded,attack_strength,defense_strength
+AFC Bournemouth,34,52,52,1.5294,1.5294
+Arsenal FC,34,64,26,1.8824,0.7647
+Aston Villa FC,34,47,42,1.3824,1.2353
+Brentford FC,33,48,44,1.4545,1.3333
+Brighton & Hove Albion FC,34,48,39,1.4118,1.1471
+Burnley FC,34,34,68,1.0,2.0
+Chelsea FC,34,53,45,1.5588,1.3235
+Crystal Palace FC,33,36,39,1.0909,1.1818
+Everton FC,34,41,41,1.2059,1.2059
+Fulham FC,34,44,46,1.2941,1.3529
+Leeds United FC,34,44,51,1.2941,1.5
+Liverpool FC,34,57,44,1.6765,1.2941
+Manchester City FC,33,66,29,2.0,0.8788
+Manchester United FC,33,58,45,1.7576,1.3636
+Newcastle United FC,34,46,50,1.3529,1.4706
+Nottingham Forest FC,34,41,45,1.2059,1.3235
+Sunderland AFC,34,36,45,1.0588,1.3235
+Tottenham Hotspur FC,34,43,53,1.2647,1.5588
+West Ham United FC,34,42,58,1.2353,1.7059
+Wolverhampton Wanderers FC,34,24,62,0.7059,1.8235

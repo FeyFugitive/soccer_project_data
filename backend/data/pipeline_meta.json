@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-04-27T17:49:51.888112+00:00",
+  "ingestion": {
+    "source_url": "https://api.football-data.org/v4/competitions/PL/matches",
+    "ingestion_mode": "live",
+    "ingestion_source": "football_data_api",
+    "player_stats_source": "football_data_scorers",
+    "reason": null,
+    "match_rows": 338,
+    "player_stat_rows": 200,
+    "source": "football-data.org",
+    "http_status": 200,
+    "api_matches_returned": 338,
+    "scorers_http_status": 200,
+    "scorers_returned": 200
+  },
+  "injury_source": "sportsgambler",
+  "counts": {
+    "matches": 338,
+    "player_stat_rows": 200,
+    "player_features": 200,
+    "team_features": 20,
+    "injury_records": 104
+  }
+}

@@ -1,0 +1,201 @@
+match_id,player_id,player_name,team,goals,assists,minutes,stat_granularity,matches_played
+,fdp_38101,Erling Haaland,Manchester City FC,24,7,2880,season,32
+,fdp_175994,Thiago Rodrigues,Brentford FC,21,1,2970,season,33
+,fdp_4417,Antoine Semenyo,Manchester City FC,15,4,2880,season,32
+,fdp_103125,João Pedro,Chelsea FC,14,5,2880,season,32
+,fdp_3328,Danny Welbeck,Brighton & Hove Albion FC,13,0,2970,season,33
+,fdp_4091,Morgan Gibbs-White,Nottingham Forest FC,13,4,3060,season,34
+,fdp_8279,Viktor Gyökeres,Arsenal FC,12,0,2880,season,32
+,fdp_152454,Hugo Ekitike,Liverpool FC,11,4,2610,season,29
+,fdp_7839,Dominic Calvert-Lewin,Leeds United FC,11,1,2790,season,31
+,fdp_204241,Eli Kroupi,AFC Bournemouth,11,0,3060,season,34
+,fdp_4444,Ollie Watkins,Aston Villa FC,11,2,2970,season,33
+,fdp_641,Jean-Philippe Mateta,Crystal Palace FC,10,0,2430,season,27
+,fdp_11777,Harry Wilson,Fulham FC,10,6,2880,season,32
+,fdp_8133,Richarlison,Tottenham Hotspur FC,9,4,2610,season,29
+,fdp_1684,Bruno Guimarães,Newcastle United FC,9,4,2340,season,26
+,fdp_8626,Bryan Mbeumo,Manchester United FC,9,3,2520,season,28
+,fdp_144892,Cole Palmer,Chelsea FC,9,1,2070,season,23
+,fdp_124244,Benjamin Šeško,Manchester United FC,9,1,2700,season,30
+,fdp_3305,Raúl Jiménez,Fulham FC,9,3,2970,season,33
+,fdp_82140,Morgan Rogers,Aston Villa FC,9,6,3060,season,34
+,fdp_67893,Zian Flemming,Burnley FC,9,0,2520,season,28
+,fdp_102603,Enzo Fernández,Chelsea FC,8,3,2880,season,32
+,fdp_3257,Bruno Fernandes,Manchester United FC,8,18,2700,season,30
+,fdp_125044,Beto,Everton FC,8,1,2970,season,33
+,fdp_140194,Kiernan Dewsbury Hall,Everton FC,8,4,2430,season,27
+,fdp_11414,Jarrod Bowen,West Ham United FC,8,10,3060,season,34
+,fdp_3231,Casemiro,Manchester United FC,8,2,2790,season,31
+,fdp_30842,Matheus Cunha,Manchester United FC,8,2,2700,season,30
+,fdp_3754,Mohamed Salah,Liverpool FC,7,6,2430,season,27
+,fdp_150778,Jaidon Anthony,Burnley FC,7,1,3060,season,34
+,fdp_3638,Ismaïla Sarr,Crystal Palace FC,7,1,2070,season,23
+,fdp_133547,Nick Woltemade,Newcastle United FC,7,3,2700,season,30
+,fdp_123286,Kevin Schade,Brentford FC,7,3,2700,season,30
+,fdp_7888,Phil Foden,Manchester City FC,7,3,2790,season,31
+,fdp_16058,Noah Okafor,Leeds United FC,7,1,2520,season,28
+,fdp_4032,Eberechi Eze,Arsenal FC,7,2,2970,season,33
+,fdp_7459,Cody Gakpo,Liverpool FC,6,5,2880,season,32
+,fdp_7892,Lukas Nmecha,Leeds United FC,6,1,2700,season,30
+,fdp_6396,Marcus Tavernier,AFC Bournemouth,6,4,2700,season,30
+,fdp_99813,Bukayo Saka,Arsenal FC,6,3,2520,season,28
+,fdp_94091,Iliman Ndiaye,Everton FC,6,3,2520,season,28
+,fdp_131260,Evanilson,AFC Bournemouth,6,2,2880,season,32
+,fdp_8251,Callum Wilson,West Ham United FC,6,1,2970,season,33
+,fdp_97535,Brian Brobbey,Sunderland AFC,6,1,2700,season,30
+,fdp_7848,Anthony Gordon,Newcastle United FC,6,2,2340,season,26
+,fdp_19334,Florian Wirtz,Liverpool FC,6,3,2700,season,30
+,fdp_171995,Thierno Barry,Everton FC,6,1,3060,season,34
+,fdp_83599,Wilson Isidor,Sunderland AFC,5,0,2880,season,32
+,fdp_7696,Tijjani Reijnders,Manchester City FC,5,2,2970,season,33
+,fdp_2074,Pedro Neto,Chelsea FC,5,4,2880,season,32
+,fdp_177305,Dango Ouattara,Brentford FC,5,3,2430,season,27
+,fdp_16347,Dominik Szoboszlai,Liverpool FC,5,4,2880,season,32
+,fdp_115035,Martín Zubimendi,Arsenal FC,5,1,3060,season,34
+,fdp_31941,Emiliano Buendía,Aston Villa FC,5,2,2970,season,33
+,fdp_8984,Leandro Trossard,Arsenal FC,5,5,2790,season,31
+,fdp_178951,Diego Gómez,Brighton & Hove Albion FC,5,1,2700,season,30
+,fdp_15742,Tomáš Souček,West Ham United FC,5,0,2790,season,31
+,fdp_206743,Nico O'Reilly,Manchester City FC,5,2,2880,season,32
+,fdp_8076,Harvey Barnes,Newcastle United FC,5,0,3060,season,34
+,fdp_256339,Igor Jesus,Nottingham Forest FC,5,5,2970,season,33
+,fdp_102193,Crysencio Summerville,West Ham United FC,5,1,2430,season,27
+,fdp_133242,Rayan Cherki,Manchester City FC,4,10,2610,season,29
+,fdp_1543,Lucas Paquetá,West Ham United FC,4,1,1620,season,18
+,fdp_15884,João Palhinha,Tottenham Hotspur FC,4,1,2790,season,31
+,fdp_81793,Ryan Gravenberch,Liverpool FC,4,3,2880,season,32
+,fdp_169324,William Osula,Newcastle United FC,4,0,1980,season,22
+,fdp_99664,Enzo Le Fée,Sunderland AFC,4,5,2880,season,32
+,fdp_131177,Mickey van de Ven,Tottenham Hotspur FC,4,2,2880,season,32
+,fdp_65843,Anton Stach,Leeds United FC,4,3,2430,season,27
+,fdp_3392,Alex Iwobi,Fulham FC,4,3,2430,season,27
+,fdp_34646,John McGinn,Aston Villa FC,4,3,2430,season,27
+,fdp_7935,Mikel Merino,Arsenal FC,4,3,2070,season,23
+,fdp_8215,Declan Rice,Arsenal FC,4,5,2970,season,33
+,fdp_7457,Donyell Malen,Aston Villa FC,4,1,1890,season,21
+,fdp_22010,Daniel Muñoz,Crystal Palace FC,4,3,2160,season,24
+,fdp_113262,Brenden Aaronson,Leeds United FC,4,5,3060,season,34
+,fdp_192313,Chemsdine Talbi,Sunderland AFC,4,1,2520,season,28
+,fdp_213269,Jørgen Strand Larsen,Crystal Palace FC,4,1,2790,season,31
+,fdp_142732,Malick Thiaw,Newcastle United FC,4,0,3060,season,34
+,fdp_45735,Christian Romero,Tottenham Hotspur FC,4,1,2160,season,24
+,fdp_7869,Virgil van Dijk,Liverpool FC,4,0,3060,season,34
+,fdp_28416,Valentín Castellanos,West Ham United FC,4,0,1260,season,14
+,fdp_8057,Chris Wood,Nottingham Forest FC,3,0,990,season,11
+,fdp_121103,Moisés Caicedo,Chelsea FC,3,1,2700,season,30
+,fdp_7810,Trevoh Chalobah,Chelsea FC,3,0,2790,season,31
+,fdp_98816,Jurrien Timber,Arsenal FC,3,6,2700,season,30
+,fdp_7816,Callum Hudson-Odoi,Nottingham Forest FC,3,4,2700,season,30
+,fdp_85570,Emile Smith Rowe,Fulham FC,3,0,2970,season,33
+,fdp_34760,Lyle Foster,Burnley FC,3,2,2430,season,27
+,fdp_151521,Rodrigo Gomes,Wolverhampton Wanderers FC,3,0,1980,season,22
+,fdp_118489,Marc Guéhi,Manchester City FC,3,1,2790,season,31
+,fdp_161088,Alex Scott,AFC Bournemouth,3,1,3060,season,34
+,fdp_132707,Kaoru Mitoma,Brighton & Hove Albion FC,3,1,2070,season,23
+,fdp_145613,Yasin Ayari,Brighton & Hove Albion FC,3,3,2520,season,28
+,fdp_24238,Mikkel Damsgaard,Brentford FC,3,4,2700,season,30
+,fdp_11644,Matty Cash,Aston Villa FC,3,2,2790,season,31
+,fdp_23128,Gabriel,Arsenal FC,3,4,2520,season,28
+,fdp_7829,Michael Keane,Everton FC,3,0,2700,season,30
+,fdp_3959,Ryan Sessegnon,Fulham FC,3,1,2430,season,27
+,fdp_171977,Mathys Tel,Tottenham Hotspur FC,3,0,3060,season,34
+,fdp_7599,Mason Mount,Manchester United FC,3,0,2160,season,24
+,fdp_153555,Chimuanya Ugochukwu,Burnley FC,3,2,2970,season,33
+,fdp_98566,Jan Paul van Hecke,Brighton & Hove Albion FC,3,3,2880,season,32
+,fdp_187216,Mateus Fernandes,West Ham United FC,3,3,2880,season,32
+,fdp_7934,Jacob Murphy,Newcastle United FC,3,1,2880,season,32
+,fdp_107330,Elliot Anderson,Nottingham Forest FC,3,2,3060,season,34
+,fdp_137047,Amine Adli,AFC Bournemouth,3,1,2970,season,33
+,fdp_6486,Alexander Isak,Liverpool FC,3,1,1260,season,14
+,fdp_33124,Samuel Chukwueze,Fulham FC,3,4,1890,season,21
+,fdp_81189,Georginio Rutter,Brighton & Hove Albion FC,3,5,2880,season,32
+,fdp_120981,Toluwalas Arokodare,Wolverhampton Wanderers FC,3,1,2790,season,31
+,fdp_101910,Keane Lewis-Potter,Brentford FC,3,2,2970,season,33
+,fdp_211559,Patrick Dorgu,Manchester United FC,3,3,2070,season,23
+,fdp_7878,Dominic Solanke,Tottenham Hotspur FC,3,0,1350,season,15
+,fdp_203356,Rayan,AFC Bournemouth,3,2,990,season,11
+,fdp_7789,Konstantinos Mavropanos,West Ham United FC,3,0,2700,season,30
+,fdp_1780,Federico Chiesa,Liverpool FC,2,1,2880,season,32
+,fdp_178644,Eliezer Mayenda,Sunderland AFC,2,1,3060,season,34
+,fdp_121109,Daniel Ballard,Sunderland AFC,2,0,2520,season,28
+,fdp_124694,Brennan Johnson,Tottenham Hotspur FC,2,1,2880,season,32
+,fdp_8217,Josh Cullen,Burnley FC,2,2,1620,season,18
+,fdp_101076,James Garner,Everton FC,2,5,3060,season,34
+,fdp_273453,Rio Ngumoha,Liverpool FC,2,0,2970,season,33
+,fdp_3354,Hwang Heechan,Wolverhampton Wanderers FC,2,1,2610,season,29
+,fdp_170391,Pape Sarr,Tottenham Hotspur FC,2,3,2250,season,25
+,fdp_3627,Idrissa Gana Guèye,Everton FC,2,3,2250,season,25
+,fdp_187482,Yankubah Minteh,Brighton & Hove Albion FC,2,3,2880,season,32
+,fdp_133765,Neco Williams,Nottingham Forest FC,2,3,2970,season,33
+,fdp_62493,Ladislav Krejčí,Wolverhampton Wanderers FC,2,1,2610,season,29
+,fdp_10194,Mathias Jensen,Brentford FC,2,1,2970,season,33
+,fdp_7800,Eddie Nketiah,Crystal Palace FC,2,0,1080,season,12
+,fdp_142075,Maxim De Cuyper,Brighton & Hove Albion FC,2,1,2880,season,32
+,fdp_5714,Joe Rodon,Leeds United FC,2,0,2790,season,31
+,fdp_4955,Sean Longstaff,Leeds United FC,2,2,2340,season,26
+,fdp_32767,Santiago Bueno,Wolverhampton Wanderers FC,2,1,3060,season,34
+,fdp_7561,Justin Kluivert,AFC Bournemouth,2,0,1620,season,18
+,fdp_77399,Mohammed Kudus,Tottenham Hotspur FC,2,5,1710,season,19
+,fdp_244778,Estevao,Chelsea FC,2,2,2250,season,25
+,fdp_3895,Jack Grealish,Everton FC,2,6,1800,season,20
+,fdp_56628,Reece James,Chelsea FC,2,4,2520,season,28
+,fdp_34495,Ryan Christie,AFC Bournemouth,2,0,2250,season,25
+,fdp_8371,Nordi Mukiele,Sunderland AFC,2,3,2610,season,29
+,fdp_264300,Charalampos Kostoulas,Brighton & Hove Albion FC,2,1,2250,season,25
+,fdp_171141,Milos Kerkez,Liverpool FC,2,1,3060,season,34
+,fdp_191730,Nicolò Savona,Nottingham Forest FC,2,0,1620,season,18
+,fdp_133584,Amad Diallo,Manchester United FC,2,2,2430,season,27
+,fdp_77596,Tyler Adams,AFC Bournemouth,2,2,1980,season,22
+,fdp_152498,Malo Gusto,Chelsea FC,2,3,2880,season,32
+,fdp_114024,Amadou Onana,Aston Villa FC,2,0,2250,season,25
+,fdp_7817,Ross Barkley,Aston Villa FC,2,0,1620,season,18
+,fdp_8307,Ibrahim Sangaré,Nottingham Forest FC,2,2,2610,season,29
+,fdp_99775,Jeremy Doku,Manchester City FC,2,5,2340,season,26
+,fdp_190851,Jack Hinshelwood,Brighton & Hove Albion FC,2,3,2340,season,26
+,fdp_180081,Yeremy,Crystal Palace FC,2,1,2790,season,31
+,fdp_10183,Rúben Dias,Manchester City FC,2,0,2340,season,26
+,fdp_122266,Joško Gvardiol,Manchester City FC,2,1,1530,season,17
+,fdp_99731,Joshua Zirkzee,Manchester United FC,2,1,2790,season,31
+,fdp_49105,Ao Tanaka,Leeds United FC,2,0,2970,season,33
+,fdp_148289,Xavi Simons,Tottenham Hotspur FC,2,5,2520,season,28
+,fdp_177040,Archie Gray,Tottenham Hotspur FC,2,2,2790,season,31
+,fdp_10653,Joelinton,Newcastle United FC,2,1,2520,season,28
+,fdp_3236,Gabriel Jesus,Arsenal FC,2,0,1890,season,21
+,fdp_276066,Mateus Mané,Wolverhampton Wanderers FC,2,1,2070,season,23
+,fdp_9218,Taiwo Awoniyi,Nottingham Forest FC,2,1,1890,season,21
+,fdp_5613,James Justin,Leeds United FC,2,1,2970,season,33
+,fdp_171876,Habib Diarra,Sunderland AFC,2,1,1530,season,17
+,fdp_3254,Bernardo Silva,Manchester City FC,2,5,2970,season,33
+,fdp_111437,Jacob Ramsey,Newcastle United FC,2,1,2700,season,30
+,fdp_7985,Tammy Abraham,Aston Villa FC,2,0,990,season,11
+,fdp_45681,Alexis Mac Allister,Liverpool FC,2,4,2970,season,33
+,fdp_97505,Mats Wieffer,Brighton & Hove Albion FC,2,3,2160,season,24
+,fdp_3974,Matt O'Riley,Brighton & Hove Albion FC,1,0,810,season,9
+,fdp_138036,Rodrigo Muniz,Fulham FC,1,0,1530,season,17
+,fdp_77641,Dan Ndoye,Nottingham Forest FC,1,1,2520,season,28
+,fdp_133512,Riccardo Calafiori,Arsenal FC,1,2,2160,season,24
+,fdp_7861,James Milner,Brighton & Hove Albion FC,1,1,2250,season,25
+,fdp_191102,Brajan Gruda,Brighton & Hove Albion FC,1,1,1710,season,19
+,fdp_193622,Lucas Bergvall,Tottenham Hotspur FC,1,3,2160,season,24
+,fdp_151119,Fabio Carvalho,Brentford FC,1,0,900,season,10
+,fdp_137068,Tyrick Mitchell,Crystal Palace FC,1,2,2970,season,33
+,fdp_61450,Martinelli,Arsenal FC,1,3,2880,season,32
+,fdp_91512,Matheus Nunes,Manchester City FC,1,4,2880,season,32
+,fdp_46491,Omar Alderete,Sunderland AFC,1,1,2790,season,31
+,fdp_249320,Josh Acheampong,Chelsea FC,1,0,2790,season,31
+,fdp_170394,Loum Tchaouna,Burnley FC,1,0,3060,season,34
+,fdp_2041,Rodrigo Bentancur,Tottenham Hotspur FC,1,1,2070,season,23
+,fdp_3326,Harry Maguire,Manchester United FC,1,1,1890,season,21
+,fdp_181901,Alejandro Garnacho,Chelsea FC,1,4,2790,season,31
+,fdp_32938,Saša Lukić,Fulham FC,1,2,2340,season,26
+,fdp_34754,Marshall Munetsi,Wolverhampton Wanderers FC,1,1,1260,season,14
+,fdp_3477,Granit Xhaka,Sunderland AFC,1,5,2700,season,30
+,fdp_7549,Matthijs de Ligt,Manchester United FC,1,0,1170,season,13
+,fdp_7995,Kyle Walker-Peters,West Ham United FC,1,0,3060,season,34
+,fdp_171986,Nico Gonzalez,Manchester City FC,1,0,2700,season,30
+,fdp_33132,Enes Ünal,AFC Bournemouth,1,0,2070,season,23
+,fdp_192637,Murillo,Nottingham Forest FC,1,0,2340,season,26
+,fdp_8467,Bertrand Traoré,Sunderland AFC,1,0,1440,season,16
+,fdp_191939,Lewis Miley,Newcastle United FC,1,4,2430,season,27
+,fdp_8460,Kenny Tete,Fulham FC,1,0,2160,season,24
+,fdp_8346,Boubacar Kamara,Aston Villa FC,1,3,1620,season,18

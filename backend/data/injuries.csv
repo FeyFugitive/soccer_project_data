@@ -1,0 +1,105 @@
+player,team,position,matches,goals,assists,info,expected_return,status,keyword,confidence,extracted_at,source
+Eberechi Eze,Arsenal,F,29,7,2,Muscle,-,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Kai Havertz,Arsenal,F,9,1,2,Other,-,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Jurrien Timber,Arsenal,D,30,3,5,Ankle,2026-05-02,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Mikel Merino,Arsenal,M,21,4,3,Foot,2026-05-24,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Karl Hein,Arsenal,G,-,-,-,Hand,-,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Amadou Onana,Aston Villa,M,24,2,-,Knock,-,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Evann Guessand,Aston Villa,F,19,1,2,Knee,2026-05-17,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Alysson Edward,Aston Villa,F,3,-,-,Other,-,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Boubacar Kamara,Aston Villa,M,18,1,3,Knee,2026-06-01,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Julio Soler,Bournemouth,D,3,-,-,Thigh,2026-05-03,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Lewis Cook,Bournemouth,M,16,-,1,Thigh,2026-05-03,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Justin Kluivert,Bournemouth,F,18,2,-,Knee,2026-05-17,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Julian Araujo,Bournemouth,D,-,-,-,Hamstring,2026-05-17,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Joshua Dasilva,Brentford,M,-,-,-,Knee,2026-05-02,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Kaye Furo,Brentford,F,-,-,-,Knock,2026-05-02,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Jordan Henderson,Brentford,M,29,1,3,Knock,2026-05-02,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Rico Henry,Brentford,D,25,-,1,Thigh,2026-05-09,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Vitaly Janelt,Brentford,M,22,1,4,Knock,2026-05-09,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Fabio Carvalho,Brentford,F,6,1,-,Cruciate ligame,2026-09-12,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Antoni Milambo,Brentford,M,1,-,-,Knee,2026-08-10,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Ibrahim Osman,Brighton,F,-,-,-,Muscle,-,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Solly March,Brighton,M,1,-,-,Other,2026-05-02,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+James Milner,Brighton,M,19,1,1,Knock,2026-05-09,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Diego Gomez,Brighton,M,30,5,1,Knee,2026-06-01,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Evan Ferguson,Brighton,F,-,-,-,Ankle,2026-06-06,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Stefanos Tzimas,Brighton,F,9,1,1,Cruciate ligame,2026-09-12,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Adam Webster,Brighton,D,-,-,-,Knee,2026-06-01,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Axel Tuanzebe,Burnley,D,11,1,-,Other,2026-05-01,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Zeki Amdouni,Burnley,F,-,-,-,Cruciate ligame,2026-05-01,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Hannibal Mejbri,Burnley,M,23,1,3,Thigh,2026-05-01,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Connor Roberts,Burnley,D,-,-,-,Knee,2026-05-09,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Josh Cullen,Burnley,M,18,2,2,Cruciate ligame,2026-09-19,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Jordan Beyer,Burnley,D,-,-,-,Knee,-,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Ishe Samuels-Smith,Chelsea,D,-,-,-,Thigh,2026-05-07,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Estevao,Chelsea,F,22,2,2,Thigh,2026-06-01,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Reece James,Chelsea,D,27,2,4,Thigh,2026-05-04,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Filip Joergensen,Chelsea,G,3,-,-,Groin,2026-05-04,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Levi Colwill,Chelsea,D,-,-,-,Cruciate ligame,2026-05-09,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Benoit Badiashile,Chelsea,D,8,-,-,Illness,-,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Aaron Anselmino,Chelsea,D,-,-,-,Muscle,-,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Jamie Gittens,Chelsea,M,16,-,2,Thigh,2026-05-09,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Mykhaylo Mudryk,Chelsea,F,-,-,-,Doping,-,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+C. Oumar Doucoure,Crystal Palace,M,-,-,-,Knee,-,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Edward Nketiah,Crystal Palace,F,12,2,-,Hamstring,2026-06-15,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Beto,Everton,F,33,8,1,Head,2026-05-04,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Jarrad Branthwaite,Everton,D,10,1,-,Thigh,2026-06-01,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Ryan Sessegnon,Fulham,M,27,3,1,Other,-,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Alex Iwobi,Fulham,F,27,4,3,Thigh,2026-05-24,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Kenny Tete,Fulham,D,22,1,-,Ankle,2026-05-02,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Kevin,Fulham,M,23,1,1,Ankle,2026-05-24,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Gabriel Gudmundsson,Leeds,D,32,-,-,Hamstring,-,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Ilia Gruev,Leeds,M,23,-,3,Knee,2026-07-13,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Mateo Joseph,Leeds,F,-,-,-,Ankle,-,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Mohamed Salah,Liverpool,F,25,7,6,Muscle,-,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Giorgi Mamardashvili,Liverpool,G,8,-,-,Knee,2026-05-09,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Wataru Endo,Liverpool,M,8,-,1,Ankle,2026-05-24,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Hugo Ekitike,Liverpool,F,28,11,4,Calf,2026-10-12,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Vitezslav Jaros,Liverpool,G,-,-,-,Knee,-,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Conor Bradley,Liverpool,D,15,-,1,Knee,2026-11-21,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Giovanni Leoni,Liverpool,D,-,-,-,Cruciate ligame,2026-08-03,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Stefan Bajcetic,Liverpool,M,-,-,-,Hamstring,-,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Mateo Kovacic,Man City,M,2,-,-,Red card (direct),-,suspended,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Kalvin Phillips,Man City,M,-,-,-,Muscle,-,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Rodri,Man City,M,20,1,-,Groin,2026-05-04,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Ruben Dias,Man City,D,25,2,-,Muscle,2026-05-04,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Josko Gvardiol,Man City,D,16,2,2,Lower leg,2026-05-09,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Jack Grealish,Man City,M,20,2,6,Foot,2026-06-01,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Lisandro Martinez,Man United,D,15,-,-,Red card (direct),2026-05-09,suspended,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Patrick Dorgu,Man United,M,22,3,3,Thigh,2026-05-03,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Matthijs de Ligt,Man United,D,13,1,-,Low back,2026-05-24,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Harry Amass,Man United,D,-,-,-,Hamstring,-,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Joelinton,Newcastle,M,25,2,1,Yellow cards,2026-05-02,suspended,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Anthony Gordon,Newcastle,F,26,6,2,Hip,2026-05-02,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Valentino Livramento,Newcastle,D,17,-,1,Groin,2026-05-24,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Fabian Schaer,Newcastle,D,16,-,-,Ankle,2026-05-10,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Emil Krafth,Newcastle,D,1,-,-,Knee,2026-06-01,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Jair Cunha,Nott’m Forest,D,5,-,-,Other,-,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Murillo,Nott’m Forest,D,25,1,-,Thigh,2026-05-10,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Callum Hudson-Odoi,Nott’m Forest,F,30,3,4,Thigh,2026-07-20,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Nicolo Savona,Nott’m Forest,D,14,2,-,Knee,2026-06-01,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Willy Boly,Nott’m Forest,D,-,-,-,Knee,-,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+John Victor,Nott’m Forest,G,5,-,-,Knee,2026-06-01,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Jocelin Ta Bi,Sunderland,F,1,-,-,Ankle,2026-05-02,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Nilson Angulo,Sunderland,F,5,-,-,Other,2026-05-09,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Bertrand Traore,Sunderland,F,12,1,-,Knee,2026-05-09,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Simon Moore,Sunderland,G,-,-,-,Hand,-,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Romaine Mundle,Sunderland,F,14,-,-,Thigh,2026-05-17,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Jenson Seelt,Sunderland,D,2,-,-,Knee,-,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Xavi Simons,Tottenham,M,28,2,5,Cruciate ligame,2026-06-01,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Dominic Solanke,Tottenham,F,15,3,-,Muscle,-,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Pape Sarr,Tottenham,M,23,2,3,Shoulder,2026-05-03,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Destiny Udogie,Tottenham,D,16,-,1,Other,2026-05-03,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Ben Davies,Tottenham,D,3,1,-,Lower leg,2026-05-03,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Guglielmo Vicario,Tottenham,G,31,-,-,Low back,2026-05-03,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Mohammed Kudus,Tottenham,M,19,2,5,Thigh,2026-06-01,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Cristian Romero,Tottenham,D,23,4,1,Knee,2026-06-01,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Luka Vuskovic,Tottenham,D,-,-,-,Knee,-,doubtful,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Dejan Kulusevski,Tottenham,M,-,-,-,Knee,2026-06-01,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Wilson Odobert,Tottenham,F,24,-,2,Knee,2026-11-28,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Lukasz Fabianski,West Ham,G,-,-,-,Low back,-,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Yerson Mosquera,Wolverhampton,D,23,-,-,Yellow cards,2026-05-02,suspended,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Sam Johnstone,Wolverhampton,G,12,-,-,Shoulder,2026-06-01,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Enso Gonzalez,Wolverhampton,F,-,-,-,Knee,-,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
+Boubacar Traore,Wolverhampton,M,-,-,-,Rib,-,unavailable,sportsgambler,1.0,2026-04-27T17:49:51.851952+00:00,https://www.sportsgambler.com/injuries/football/england-premier-league/
