@@ -1,0 +1,27 @@
+{
+  "league_id": "epl",
+  "registry": {
+    "name": "Premier League",
+    "region": "EU"
+  },
+  "count": 6,
+  "markets": [
+    {
+      "league_id": "epl",
+      "match_key": "tao_abc123",
+      "home_team": "Example FC",
+      "away_team": "Sample United",
+      "commence_time": "2026-05-10T16:30:00Z",
+      "market": "h2h",
+      "selection": "draw",
+      "price_decimal": 3.4,
+      "price_american": null,
+      "bookmaker_id": "betfair",
+      "bookmaker_title": "Betfair",
+      "source_provider": "the_odds_api",
+      "source_url": "https://api.the-odds-api.com/v4/sports",
+      "captured_at": "2026-05-06T12:00:00+00:00",
+      "adapter_version": "1"
+    }
+  ]
+}

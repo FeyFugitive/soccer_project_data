@@ -1,0 +1,24 @@
+{
+  "match_key": "espn_740718",
+  "league_id": "epl",
+  "count": 3,
+  "markets": [
+    {
+      "league_id": "epl",
+      "match_key": "espn_740718",
+      "home_team": "Example FC",
+      "away_team": "Sample United",
+      "commence_time": "2026-05-10T16:30Z",
+      "market": "h2h",
+      "selection": "home",
+      "price_decimal": 2.05,
+      "price_american": "+105",
+      "bookmaker_id": "123",
+      "bookmaker_title": "DraftKings",
+      "source_provider": "espn_scoreboard_embedded",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard",
+      "captured_at": "2026-05-06T12:00:00+00:00",
+      "adapter_version": "1"
+    }
+  ]
+}

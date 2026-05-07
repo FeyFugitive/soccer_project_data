@@ -1,0 +1,42 @@
+[
+  {
+    "id": "epl",
+    "name": "Premier League",
+    "region": "EU",
+    "country": "England",
+    "espn_scoreboard_league": "eng.1",
+    "the_odds_api_sport": "soccer_epl"
+  },
+  {
+    "id": "laliga",
+    "name": "La Liga",
+    "region": "EU",
+    "country": "Spain",
+    "espn_scoreboard_league": "esp.1",
+    "the_odds_api_sport": "soccer_spain_la_liga"
+  },
+  {
+    "id": "bundesliga",
+    "name": "Bundesliga",
+    "region": "EU",
+    "country": "Germany",
+    "espn_scoreboard_league": "ger.1",
+    "the_odds_api_sport": "soccer_germany_bundesliga"
+  },
+  {
+    "id": "seriea",
+    "name": "Serie A",
+    "region": "EU",
+    "country": "Italy",
+    "espn_scoreboard_league": "ita.1",
+    "the_odds_api_sport": "soccer_italy_serie_a"
+  },
+  {
+    "id": "ligue1",
+    "name": "Ligue 1",
+    "region": "EU",
+    "country": "France",
+    "espn_scoreboard_league": "fra.1",
+    "the_odds_api_sport": "soccer_france_ligue_one"
+  }
+]

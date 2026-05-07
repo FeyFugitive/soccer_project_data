@@ -1,0 +1,27 @@
+{
+  "events": [
+    {
+      "id": "999001",
+      "date": "2026-05-10T12:00Z",
+      "competitions": [
+        {
+          "date": "2026-05-10T15:00Z",
+          "competitors": [
+            { "homeAway": "home", "team": { "displayName": "Alpha FC" } },
+            { "homeAway": "away", "team": { "displayName": "Beta United" } }
+          ],
+          "odds": [
+            {
+              "provider": { "id": "dk", "name": "DraftKings" },
+              "moneyline": {
+                "home": { "close": { "odds": "-150" } },
+                "away": { "close": { "odds": "+400" } },
+                "draw": { "close": { "odds": "+280" } }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

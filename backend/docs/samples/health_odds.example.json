@@ -1,0 +1,30 @@
+{
+  "odds_meta": {
+    "sources": [
+      {
+        "adapter": "espn_scoreboard_embedded",
+        "rows_raw": 120,
+        "rows_valid": 118
+      },
+      {
+        "adapter": "the_odds_api",
+        "rows_raw": 0,
+        "rows_valid": 0
+      }
+    ],
+    "errors": [],
+    "rows_total": 118,
+    "leagues_requested": ["epl", "laliga", "bundesliga", "seriea", "ligue1"],
+    "generated_at": "2026-05-06T12:00:01+00:00",
+    "captured_at_latest": "2026-05-06T12:00:00.123456+00:00"
+  },
+  "artifacts": {
+    "odds_snapshots.csv": "2026-05-06T12:00:02+00:00",
+    "odds_meta.json": "2026-05-06T12:00:02+00:00"
+  },
+  "coverage_rows_by_league": {
+    "epl": 48,
+    "laliga": 24
+  },
+  "total_rows": 118
+}
